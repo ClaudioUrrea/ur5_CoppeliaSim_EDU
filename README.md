@@ -3,6 +3,8 @@
 [![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.30017611-blue)](https://doi.org/10.6084/m9.figshare.30017611)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+Published article: Urrea, C. Adaptive Multi-Objective Reinforcement Learning for Real-Time Manufacturing Robot Control. *Machines* **2025**, *13*(12), 1148. https://doi.org/10.3390/machines13121148
+
 ## Overview
 
 This repository contains the complete implementation of the Adaptive Multi-Objective Reinforcement Learning for Intelligent Manufacturing Robot using the UR5 robot in CoppeliaSim EDU.
@@ -128,12 +130,15 @@ If you use this code or data in your research, please cite:
 
 ```bibtex
 @article{urrea2025amorl,
-  title={Adaptive Multi-Objective Reinforcement Learning for Intelligent Manufacturing Robots: Real-Time Optimization and Control in Automated Pick-and-Place Operations},
+  title={Adaptive Multi-Objective Reinforcement Learning for Real-Time Manufacturing Robot Control},
   author={Urrea, Claudio},
   journal={Machines},
+  volume={13},
+  number={12},
+  pages={1148},
   year={2025},
   publisher={MDPI},
-  doi={[DOI when published]}
+  doi={10.3390/machines13121148}
 }
 ```
 
